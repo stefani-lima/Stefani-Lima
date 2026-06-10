@@ -2,7 +2,7 @@
 
 **`Desenvolvedora Júnior`**
 
-Eu me chamo Stéfani de Lima dos Santos, tenho 21 anos e sou natural de Rio do Sul, SC. Atualmente, estou cursando Sistemas de Informação na UNIDAVI.
+Estudante de Sistemas de Informação com foco em desenvolvimento back-end utilizando Python e PostgreSQL. Possuo experiência com lógica de programação, modelagem de banco de dados, desenvolvimento web e projetos acadêmicos. Busco minha primeira oportunidade na área de tecnologia para desenvolver minhas habilidades práticas e crescer profissionalmente.
 
 ---
 
